@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Medisphere | Hospital Management</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="toast" class="toast" role="status"></div>
+  <section id="authView" class="auth-shell">
+    <div class="auth-brand">
+      <div class="brand-mark">M</div>
+      <span>medisphere</span>
+    </div>
+    <div class="auth-card">
+      <div class="eyebrow">HOSPITAL MANAGEMENT SYSTEM</div>
+      <h1>Care, connected.</h1>
+      <p class="muted">A simpler way to manage appointments and patient care.</p>
+      <div class="tabs">
+        <button class="tab active" data-auth-tab="login">Sign in</button>
+        <button class="tab" data-auth-tab="register">Create account</button>
+      </div>
+      <form id="loginForm" class="auth-form">
+        <label>Email address<input id="loginEmail" type="email" placeholder="you@example.com" required></label>
+        <label>Password<input id="loginPassword" type="password" placeholder="Enter your password" required></label>
+        <button class="primary-btn full" type="submit">Sign in <span>→</span></button>
+        <p class="hint">Demo admin: <b>admin@gmail.com</b> · Password: <b>admin123</b></p>
+      </form>
+      <form id="registerForm" class="auth-form hidden">
+        <label>Full name<input id="registerName" type="text" maxlength="49" placeholder="Your full name" required></label>
+        <label>Email address<input id="registerEmail" type="email" maxlength="49" placeholder="you@example.com" required></label>
+        <label>Password<input id="registerPassword" type="password" maxlength="29" minlength="4" placeholder="Create a password" required></label>
+        <button class="primary-btn full" type="submit">Create patient account <span>→</span></button>
+        <p class="hint">For demonstration only. Do not enter real medical or sensitive information.</p>
+      </form>
+    </div>
+    <div class="auth-foot">MEDISPHERE · ACADEMIC DEMONSTRATION</div>
+  </section>
+
+  <div id="appView" class="app-shell hidden">
+    <aside class="sidebar">
+      <div class="side-brand"><div class="brand-mark">M</div><span>medisphere</span></div>
+      <div class="side-label">WORKSPACE</div>
+      <nav id="nav"></nav>
+      <div class="sidebar-bottom">
+        <div class="secure-note"><span class="status-dot"></span><div><b>Demo environment</b><small>Browser-based storage</small></div></div>
+        <button id="logoutBtn" class="logout-btn">↪ <span>Sign out</span></button>
+      </div>
+    </aside>
+    <main class="main">
+      <header class="topbar">
+        <div><div class="eyebrow" id="pageEyebrow">OVERVIEW</div><h2 id="pageTitle">Dashboard</h2></div>
+        <div class="profile"><div class="avatar" id="avatar">A</div><div><b id="profileName">Admin</b><small id="profileRole">Administrator</small></div></div>
+      </header>
+      <section id="content" class="content"></section>
+      <footer>Medisphere · Academic project demonstration <span>Not for real patient data</span></footer>
+    </main>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
